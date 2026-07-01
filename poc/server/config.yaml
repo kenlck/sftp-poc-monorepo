@@ -1,0 +1,12 @@
+listen: ":2222"
+
+host_key:
+  path: "../poc/server/data/host_key"
+  algorithm: ed25519
+
+users:
+  - username: alice
+    root_dir: "../poc/server/data/alice"
+    authorized_keys:
+      - "../poc/client/alice_ed25519.pub"
+      - "../poc/client/alice_rsa.pub"

@@ -1,0 +1,17 @@
+listen: ":2222"
+
+host_key:
+  path: "./data/host_key"
+  algorithm: ed25519
+
+users:
+  - username: alice
+    password: "${ALICE_PASSWORD}"
+    root_dir: "./data/alice"
+    authorized_keys:
+      - "./keys/alice.pub"
+
+  - username: bob
+    root_dir: "./data/bob"
+    authorized_keys:
+      - "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIExampleInlineKeyString example@localhost"

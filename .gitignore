@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Generated POC secrets and local assets
+poc/client/alice_*
+poc/client/known_hosts
+poc/client/sftp-batch.txt
+poc/client/sample-upload.txt
+poc/server/data/
+
+# Local env files
+java-sftp-client-sample/.env.poc
+java-sftp-client-sample/.env.poc.ed25519
+java-sftp-client-sample/.env.poc.rsa

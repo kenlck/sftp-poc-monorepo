@@ -1,0 +1,14 @@
+# Generated host keys
+data/host_key
+**/host_key
+
+# Local data directories
+data/
+
+# Secret-bearing local config overrides
+config.yaml
+
+# Go build artifacts
+/bin/
+*.exe
+.plan
